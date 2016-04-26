@@ -1,0 +1,1 @@
+Tạo trang CV Linkedln bằng AngularJS
